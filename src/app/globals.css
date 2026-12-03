@@ -1,0 +1,6 @@
+@import "tailwindcss";
+:root { --bg: #0b0f1e; --panel: #131a2e; --line: #26304d; --violet: #8b5cf6; --blue: #38bdf8; }
+html { background: var(--bg); color-scheme: dark; }
+body { background: radial-gradient(900px 400px at 80% -5%, rgba(139,92,246,.22), transparent), var(--bg); color: #e6e9f5; font-family: system-ui, sans-serif; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
